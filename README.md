@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 [![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-A phone at 3% spends its last line enforcing the screen-time limit
-its owner set in January and ignored by lunch. One original English
+A phone at 3% spends its last line on a will: the charger it loved,
+47 unread tabs, and Maps, whose shortcut was a lie. One original English
 sentence, at most 140 characters, written to `/output/entry.txt`.
 
 ## Run it

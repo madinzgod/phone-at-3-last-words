@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3%, I'm not dying, I'm finally enforcing the screen-time "
-    "limit you set in January and ignored by lunch."
+    "Tell my charger I loved it, tell the 47 open tabs I never read "
+    "them, and tell Maps I knew the shortcut was a lie."
 )
 
 
