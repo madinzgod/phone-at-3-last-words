@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3% I become honest: your 'quick scroll' was 4 hours, your ex "
-    "is typing, and I'm taking both secrets with me."
+    "At 3% I confess: that gas-station cable never charged me, it "
+    "only held my hand while I died, and your 6 a.m. alarm is a rumor."
 )
 
 

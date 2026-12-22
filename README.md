@@ -4,9 +4,10 @@
 [![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 [![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-A phone at 3% becomes honest about a 4-hour "quick scroll" and an
-ex who is typing, then takes both secrets with it. One original English
-sentence, at most 140 characters, written to `/output/entry.txt`.
+A phone at 3% confesses that the gas-station cable never charged it,
+only held its hand while it died, and the 6 a.m. alarm is now a rumor.
+One original English sentence, at most 140 characters, written to
+`/output/entry.txt`.
 
 ## Run it
 
