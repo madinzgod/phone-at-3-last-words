@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "I spent my last 3% opening your 2 a.m. 'u up?' text, so legally "
-    "this death is a group project."
+    "Low battery? Bold words from someone who charged me to 41%, "
+    "called it 'basically full,' and left for a wedding."
 )
 
 
