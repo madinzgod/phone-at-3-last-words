@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Tell my charger I loved it, tell the 47 open tabs I never read "
-    "them, and tell Maps I knew the shortcut was a lie."
+    "I spent my last 3% opening your 2 a.m. 'u up?' text, so legally "
+    "this death is a group project."
 )
 
 
