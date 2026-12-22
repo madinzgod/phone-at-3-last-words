@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "I have 3% left, so choose: the boarding pass, your ex's apology, "
-    "or the flashlight — I can't save all three of you."
+    "At 3% I become honest: your 'quick scroll' was 4 hours, your ex "
+    "is typing, and I'm taking both secrets with me."
 )
 
 
