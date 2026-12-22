@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "Low battery? Bold words from someone who charged me to 41%, "
-    "called it 'basically full,' and left for a wedding."
+    "I have 3% left, so choose: the boarding pass, your ex's apology, "
+    "or the flashlight — I can't save all three of you."
 )
 
 
