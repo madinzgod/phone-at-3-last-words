@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3% I confess: that gas-station cable never charged me, it "
-    "only held my hand while I died, and your 6 a.m. alarm is a rumor."
+    "At 3% I leave you my estate: 47 open tabs, a 6 a.m. alarm, "
+    "and the text from your ex you will now never get to read."
 )
 
 
