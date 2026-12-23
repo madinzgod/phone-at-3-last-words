@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3% I have 47 tabs open, no charger, and the confidence of a man "
-    "who just said, 'It'll last the drive.'"
+    "At 3% I'm not dying, I'm being buried alive under 47 tabs, full "
+    "brightness, and a charger in the other room."
 )
 
 
