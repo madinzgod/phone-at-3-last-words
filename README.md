@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 [![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-A phone at 3% is being buried alive under 47 tabs, full brightness,
-and a charger left in the other room.
+A phone at 3% leaves behind 47 tabs, an unsent apology, and a
+charger cable that only works at one sacred angle.
 One original English sentence, at most 140 characters, written to
 `/output/entry.txt`.
 
