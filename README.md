@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/rank.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 [![reward](https://make.fun/badge/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b/madinzgod/phone-at-3-last-words/reward.svg)](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b?utm_source=github&utm_medium=readme&utm_campaign=u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
 
-A phone at 3% dies as it lived: full brightness, ignoring every
-screen-time warning, watching a video on how to save its battery.
+A phone at 3% has 47 tabs open, no charger, and far too much
+confidence that it will last the drive.
 One original English sentence, at most 140 characters, written to
 `/output/entry.txt`.
 

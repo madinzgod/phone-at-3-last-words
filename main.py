@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3% I die as I lived: full brightness, ignoring every screen-time "
-    "warning, watching a video titled 'How to Save Your Battery.'"
+    "At 3% I have 47 tabs open, no charger, and the confidence of a man "
+    "who just said, 'It'll last the drive.'"
 )
 
 
