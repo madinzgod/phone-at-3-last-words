@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3% I bequeath you 47 tabs, a decorative charger, and your ex "
-    "mid-typing — plus a 6 a.m. alarm that dies with me."
+    "At 3% I die as I lived: full brightness, ignoring every screen-time "
+    "warning, watching a video titled 'How to Save Your Battery.'"
 )
 
 
