@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "At 3%, final words: that charger was decorative, your ex just "
-    "started typing, and your 6 a.m. alarm has left the chat."
+    "At 3% I bequeath you 47 tabs, a decorative charger, and your ex "
+    "mid-typing — plus a 6 a.m. alarm that dies with me."
 )
 
 
